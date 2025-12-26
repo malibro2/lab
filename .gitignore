@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs (never commit)
+logs/
+*.log
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Secrets (never commit)
+*.env
+.env
+secrets/
+*.key
+*.pem
+
+# Shell history
+.zsh_history
+.bash_history
